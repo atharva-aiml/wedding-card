@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Aarav &amp; Meera · Shubh Vivah</title>
+  <meta name="description" content="You are invited to the wedding of Aarav and Meera, 12 to 14 February 2027, Udaipur.">
+  <meta name="theme-color" content="#3A0B16">
+  <meta property="og:title" content="Aarav &amp; Meera · Shubh Vivah">
+  <meta property="og:description" content="12 to 14 February 2027 · Udaipur, Rajasthan. Break the seal to open your invitation.">
+  <link rel="icon" href="assets/seal.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@300..700&family=Tiro+Devanagari+Hindi&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#invitation">Skip to the invitation</a>
+
+<!-- Shared drawing parts. Marigold and leaf symbols are generated in app.js -->
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs id="sprite-defs">
+    <radialGradient id="g-wax" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#C4283A"/>
+      <stop offset=".6" stop-color="#8E1424"/>
+      <stop offset="1" stop-color="#5A0A16"/>
+    </radialGradient>
+    <radialGradient id="g-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFD36B" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFD36B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g-brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7D27A"/>
+      <stop offset=".5" stop-color="#C8922F"/>
+      <stop offset="1" stop-color="#8A5A14"/>
+    </linearGradient>
+    <pattern id="p-jaali" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="18" height="18" fill="#2A0810"/>
+      <path d="M9 1 L17 9 L9 17 L1 9 Z" fill="none" stroke="#4A1420" stroke-width="1.2"/>
+      <circle cx="9" cy="9" r="1.6" fill="#5C1A28"/>
+    </pattern>
+    <symbol id="diya" viewBox="-20 -34 40 44">
+      <path class="diya__flame" d="M0 -32 C6 -22 7 -14 0 -8 C-7 -14 -6 -22 0 -32 Z" fill="#FFC23D"/>
+      <path class="diya__flame-core" d="M0 -24 C3 -18 3 -13 0 -10 C-3 -13 -3 -18 0 -24 Z" fill="#FFF3C4"/>
+      <path d="M-18 -4 C-12 8 12 8 18 -4 C10 -7 -10 -7 -18 -4 Z" fill="url(#g-brass)"/>
+      <path d="M-18 -4 C-10 -7 10 -7 18 -4" fill="none" stroke="#6B3E0B" stroke-width="1.2"/>
+    </symbol>
+    <symbol id="sparkle" viewBox="-10 -10 20 20">
+      <path d="M0 -10 C1 -2 2 -1 10 0 C2 1 1 2 0 10 C-1 2 -2 1 -10 0 C-2 -1 -1 -2 0 -10 Z"/>
+    </symbol>
+    <symbol id="seal-face" viewBox="-60 -60 120 120">
+      <path d="M0 -54 C14 -56 22 -48 33 -45 C46 -41 50 -30 53 -18 C57 -5 50 6 53 18 C56 32 44 40 34 47 C22 55 12 52 0 55 C-13 57 -22 50 -34 46 C-47 41 -52 30 -54 17 C-57 4 -50 -6 -53 -19 C-55 -33 -45 -41 -33 -46 C-22 -51 -13 -52 0 -54 Z" fill="url(#g-wax)"/>
+      <circle r="38" fill="none" stroke="#5A0A16" stroke-width="3" opacity=".7"/>
+      <circle r="35" fill="none" stroke="#E8A0A0" stroke-width="1" opacity=".35"/>
+      <text class="seal__mono" y="9" text-anchor="middle">AM</text>
+      <path d="M-24 -26 C-14 -34 14 -34 24 -26" fill="none" stroke="#E8A0A0" stroke-width="1.5" opacity=".35" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Suite index: the page's navigation -->
+<button class="suite-btn" id="suiteBtn" type="button" aria-haspopup="dialog" aria-controls="suite" aria-label="Open the invitation index">
+  <svg viewBox="-60 -60 120 120" aria-hidden="true"><use href="#seal-face" x="-60" y="-60" width="120" height="120"/></svg>
+</button>
+<dialog class="suite" id="suite" aria-labelledby="suite-title">
+  <div class="suite__head">
+    <p class="suite__title" id="suite-title">The invitation suite</p>
+    <button class="icon-btn" type="button" data-close aria-label="Close the index">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <nav aria-label="Sections">
+    <ol class="suite__list">
+      <li><a href="#invitation">The invitation</a></li>
+      <li><a href="#countdown">Counting the days</a></li>
+      <li><a href="#haldi">Haldi <span>Fri 12 Feb</span></a></li>
+      <li><a href="#sangeet">Mehendi &amp; Sangeet <span>Fri 12 Feb</span></a></li>
+      <li><a href="#shaadi">Shubh Vivah <span>Sat 13 Feb</span></a></li>
+      <li><a href="#reception">Reception <span>Sun 14 Feb</span></a></li>
+      <li><a href="#dress">What to wear</a></li>
+      <li><a href="#venue">Where we'll celebrate</a></li>
+      <li><a href="#rsvp">Kindly reply</a></li>
+    </ol>
+  </nav>
+</dialog>
+
+<main>
+
+<!-- 1 · THE ENVELOPE ------------------------------------------------------>
+<section class="hero g-dusk" id="envelope" aria-label="Your invitation">
+  <div class="layer hero__sky" aria-hidden="true">
+    <svg class="hero__stars" viewBox="0 0 400 860" preserveAspectRatio="xMidYMid slice"></svg>
+  </div>
+  <div class="layer hero__lanterns" aria-hidden="true">
+    <svg class="lantern lantern--l" viewBox="0 0 80 200"><use href="#lantern"/></svg>
+    <svg class="lantern lantern--r" viewBox="0 0 80 200"><use href="#lantern"/></svg>
+  </div>
+
+  <div class="hero__content">
+    <p class="hero__blessing" lang="hi">शुभ विवाह</p>
+
+    <div class="env" id="heroEnv">
+      <div class="env__back"></div>
+      <div class="env__card">
+        <div class="env__card-inner">
+          <p class="env__invoke" lang="sa">॥ श्री गणेशाय नमः ॥</p>
+          <svg class="env__kalash" viewBox="0 0 80 80" aria-hidden="true">
+            <use href="#mg" class="mg mg--o" x="22" y="0" width="14" height="14"/>
+            <use href="#mg" class="mg mg--y" x="33" y="-2" width="14" height="14"/>
+            <use href="#mg" class="mg mg--o" x="44" y="0" width="14" height="14"/>
+            <path d="M24 14 C30 22 50 22 56 14" fill="none" stroke="#5E7A2A" stroke-width="3"/>
+            <path d="M30 20 H50 L48 26 H32 Z" fill="url(#g-brass)"/>
+            <path d="M22 30 C14 44 18 62 40 66 C62 62 66 44 58 30 C52 26 28 26 22 30 Z" fill="url(#g-brass)"/>
+            <path d="M24 40 H56" stroke="#8A1424" stroke-width="2.5"/>
+            <path d="M30 70 H50" stroke="#C8922F" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <p class="env__line">You are invited</p>
+        </div>
+      </div>
+      <svg class="env__pocket" viewBox="0 0 300 204" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0 L150 112 L0 204 Z" fill="#7A1526"/>
+        <path d="M300 0 L150 112 L300 204 Z" fill="#7A1526"/>
+        <path d="M0 204 L150 98 L300 204 Z" fill="#8C1C2E"/>
+        <path d="M0 204 L150 98 L300 204" fill="none" stroke="#E6B25A" stroke-width="1.4" opacity=".7"/>
+        <path d="M8 196 L150 106 L292 196" fill="none" stroke="#E6B25A" stroke-width=".7" opacity=".45"/>
+      </svg>
+      <div class="env__flap">
+        <svg viewBox="0 0 300 124" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 0 H300 L150 122 Z" fill="#9A2235"/>
+          <path d="M0 0 L150 122 L300 0" fill="none" stroke="#E6B25A" stroke-width="1.4" opacity=".75"/>
+          <path d="M14 4 L150 112 L286 4" fill="none" stroke="#E6B25A" stroke-width=".7" opacity=".45"/>
+        </svg>
+      </div>
+      <button class="env__seal" id="heroSeal" type="button" aria-label="Break the seal and open the invitation">
+        <svg class="seal-half seal-half--l" viewBox="-60 -60 120 120" aria-hidden="true"><use href="#seal-face" x="-60" y="-60" width="120" height="120"/></svg>
+        <svg class="seal-half seal-half--r" viewBox="-60 -60 120 120" aria-hidden="true"><use href="#seal-face" x="-60" y="-60" width="120" height="120"/></svg>
+      </button>
+    </div>
+
+    <h1 class="hero__names">Aarav <span class="amp">&amp;</span> Meera</h1>
+    <p class="hero__date">12 · 13 · 14 February 2027 <span class="hero__place">Udaipur, Rajasthan</span></p>
+    <p class="hero__hint" id="heroHint">Tap the seal to open</p>
+  </div>
+
+  <div class="layer hero__floor" aria-hidden="true">
+    <svg viewBox="-20 -34 40 44"><use href="#diya" x="-20" y="-34" width="40" height="44"/></svg>
+    <svg viewBox="-20 -34 40 44"><use href="#diya" x="-20" y="-34" width="40" height="44"/></svg>
+    <svg viewBox="-20 -34 40 44"><use href="#diya" x="-20" y="-34" width="40" height="44"/></svg>
+    <svg viewBox="-20 -34 40 44"><use href="#diya" x="-20" y="-34" width="40" height="44"/></svg>
+    <svg viewBox="-20 -34 40 44"><use href="#diya" x="-20" y="-34" width="40" height="44"/></svg>
+  </div>
+
+  <div class="layer hero__arch" aria-hidden="true">
+    <svg viewBox="0 0 400 860" preserveAspectRatio="xMidYMid slice">
+      <path fill="url(#p-jaali)" fill-rule="evenodd" d="M0 0 H400 V860 H0 Z M48 860 V360 C48 300 70 262 104 236 C116 214 140 196 160 190 C172 160 186 142 200 128 C214 142 228 160 240 190 C260 196 284 214 296 236 C330 262 352 300 352 360 V860 Z"/>
+      <path fill="none" stroke="#8A5A14" stroke-width="7" d="M48 860 V360 C48 300 70 262 104 236 C116 214 140 196 160 190 C172 160 186 142 200 128 C214 142 228 160 240 190 C260 196 284 214 296 236 C330 262 352 300 352 360 V860"/>
+      <path fill="none" stroke="#F0C063" stroke-width="1.6" d="M48 860 V360 C48 300 70 262 104 236 C116 214 140 196 160 190 C172 160 186 142 200 128 C214 142 228 160 240 190 C260 196 284 214 296 236 C330 262 352 300 352 360 V860"/>
+      <path fill="none" stroke="#F0C063" stroke-width=".8" opacity=".5" d="M36 860 V356 C36 290 60 250 96 224 C110 200 134 182 152 176 C166 146 182 126 200 110 C218 126 234 146 248 176 C266 182 290 200 304 224 C340 250 364 290 364 356 V860"/>
+      <g class="toran" data-toran="hero"></g>
+    </svg>
+  </div>
+  <div class="layer hero__petals" aria-hidden="true"></div>
+</section>
+
+<!-- 2 · THE INVITATION ------------------------------------------------------>
+<section class="invite g-paper" id="invitation" aria-labelledby="invite-names">
+  <svg class="invite__toran" viewBox="0 0 400 120" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g class="toran" data-toran="flat"></g></svg>
+  <div class="invite__frame">
+    <svg class="corner corner--tl" viewBox="0 0 80 80" aria-hidden="true"><use href="#corner"/></svg>
+    <svg class="corner corner--tr" viewBox="0 0 80 80" aria-hidden="true"><use href="#corner"/></svg>
+    <svg class="corner corner--bl" viewBox="0 0 80 80" aria-hidden="true"><use href="#corner"/></svg>
+    <svg class="corner corner--br" viewBox="0 0 80 80" aria-hidden="true"><use href="#corner"/></svg>
+
+    <p class="invite__invoke rise" lang="sa">॥ श्री गणेशाय नमः ॥</p>
+    <p class="invite__lede rise">With the blessings of our elders<br>and joy in our hearts</p>
+    <p class="invite__hosts rise">Mrs. Anjali <span class="nw">&amp; Mr. Rajesh Mehta</span></p>
+    <p class="invite__ask rise">request the pleasure of your company at the wedding of their son</p>
+    <h2 class="invite__names" id="invite-names">
+      <span class="invite__name" data-split>Aarav</span>
+      <span class="invite__with rise">with</span>
+      <span class="invite__name" data-split>Meera</span>
+    </h2>
+    <p class="invite__ask rise">daughter of <span class="nw">Mrs. Lakshmi &amp; Mr. Suresh Iyer</span></p>
+    <svg class="divider rise" viewBox="0 0 240 24" aria-hidden="true">
+      <path d="M0 12 H96 M144 12 H240" stroke="currentColor" stroke-width="1"/>
+      <use href="#mg" class="mg mg--o" x="108" y="0" width="24" height="24"/>
+      <circle cx="100" cy="12" r="2.5" fill="currentColor"/><circle cx="140" cy="12" r="2.5" fill="currentColor"/>
+    </svg>
+    <p class="invite__when rise">Friday 12 to Sunday 14 February 2027</p>
+    <p class="invite__where rise">Rangmahal Lake Palace, Udaipur, Rajasthan</p>
+  </div>
+</section>
+
+<!-- 3 · COUNTDOWN (authored stillness) ----------------------------------------->
+<section class="count g-dusk" id="countdown" aria-labelledby="count-h">
+  <svg class="count__sparkles" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="wrap">
+    <h2 class="count__h rise" id="count-h">Every little moment has been leading to this one.</h2>
+    <div class="timer rise" role="timer" aria-labelledby="count-cap">
+      <div class="timer__unit"><span class="timer__num" data-unit="d">--</span><span class="timer__lab">Days</span></div>
+      <div class="timer__unit"><span class="timer__num" data-unit="h">--</span><span class="timer__lab">Hours</span></div>
+      <div class="timer__unit"><span class="timer__num" data-unit="m">--</span><span class="timer__lab">Minutes</span></div>
+      <div class="timer__unit"><span class="timer__num" data-unit="s">--</span><span class="timer__lab">Seconds</span></div>
+    </div>
+    <p class="count__cap rise" id="count-cap">until the pheras, Saturday 13 February 2027 at 8:15 in the evening</p>
+  </div>
+</section>
+
+<!-- 4 · HALDI ------------------------------------------------------------>
+<section class="event event--haldi g-haldi" id="haldi" aria-labelledby="haldi-h">
+  <div class="haldi__sun" aria-hidden="true"></div>
+  <div class="event__art haldi__art" aria-hidden="true">
+    <svg viewBox="0 0 360 320">
+      <g class="haldi__rays" transform="translate(180 150)"></g>
+      <circle cx="180" cy="150" r="70" fill="#FFE08A"/>
+      <circle cx="180" cy="150" r="52" fill="#FFEBB0"/>
+      <g class="haldi__float">
+        <use href="#mg" class="mg mg--o" x="46" y="58" width="46" height="46"/>
+        <use href="#mg" class="mg mg--y" x="270" y="40" width="40" height="40"/>
+        <use href="#mg" class="mg mg--o" x="284" y="170" width="30" height="30"/>
+        <use href="#mg" class="mg mg--y" x="34" y="176" width="34" height="34"/>
+      </g>
+      <!-- brass urli with turmeric -->
+      <ellipse cx="180" cy="262" rx="116" ry="20" fill="#B87A1C" opacity=".35"/>
+      <path d="M72 226 C82 282 278 282 288 226 Z" fill="url(#g-brass)"/>
+      <ellipse cx="180" cy="226" rx="108" ry="18" fill="#E9A51C"/>
+      <ellipse cx="180" cy="224" rx="92" ry="13" fill="#F2B928"/>
+      <path d="M150 222 C160 214 176 216 186 222 C196 226 212 222 220 216" fill="none" stroke="#FFD86A" stroke-width="3" stroke-linecap="round"/>
+      <use href="#mg" class="mg mg--o" x="112" y="200" width="28" height="28"/>
+      <use href="#mg" class="mg mg--y" x="226" y="204" width="24" height="24"/>
+      <path d="M72 226 C82 282 278 282 288 226" fill="none" stroke="#7A4A0C" stroke-width="2"/>
+    </svg>
+  </div>
+  <div class="event__body">
+    <h2 class="event__title rise" id="haldi-h">Haldi</h2>
+    <p class="event__copy rise">A morning of turmeric, marigolds and very little mercy. Wear something you don't mind turning yellow.</p>
+    <dl class="facts rise">
+      <div><dt>When</dt><dd>Friday 12 February · 10:30 AM</dd></div>
+      <div><dt>Where</dt><dd>Poolside Lawns, Rangmahal Lake Palace</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 5 · MEHENDI & SANGEET ------------------------------------------------------>
+<section class="event event--sangeet g-peacock" id="sangeet" aria-labelledby="sangeet-h">
+  <svg class="vine vine--l" viewBox="0 0 60 900" preserveAspectRatio="none" aria-hidden="true">
+    <path class="vine__path" d="M30 0 C6 60 54 110 30 170 C6 230 54 280 30 340 C6 400 54 450 30 510 C6 570 54 620 30 680 C6 740 54 790 30 900"/>
+    <g class="vine__leaves"></g>
+  </svg>
+  <svg class="vine vine--r" viewBox="0 0 60 900" preserveAspectRatio="none" aria-hidden="true">
+    <path class="vine__path" d="M30 0 C54 60 6 110 30 170 C54 230 6 280 30 340 C54 400 6 450 30 510 C54 570 6 620 30 680 C54 740 6 790 30 900"/>
+    <g class="vine__leaves"></g>
+  </svg>
+  <div class="event__art sangeet__art" aria-hidden="true">
+    <svg viewBox="0 0 320 320" class="mandala"></svg>
+  </div>
+  <div class="event__body">
+    <h2 class="event__title rise" id="sangeet-h">Mehendi <span class="amp">&amp;</span> Sangeet</h2>
+    <p class="event__copy rise">Henna in the afternoon, then the families take the floor. Practise your steps: the Iyers have been rehearsing since Diwali.</p>
+    <dl class="facts rise">
+      <div><dt>Mehendi</dt><dd>Friday 12 February · 3:00 PM</dd></div>
+      <div><dt>Sangeet</dt><dd>Friday 12 February · 7:30 PM</dd></div>
+      <div><dt>Where</dt><dd>The Courtyard, Rangmahal Lake Palace</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 6 · SHUBH VIVAH (the peak) -------------------------------------------------->
+<section class="event event--shaadi g-sindoor" id="shaadi" aria-labelledby="shaadi-h">
+  <div class="pheras" id="pheras">
+    <header class="pheras__head">
+      <h2 class="event__title" id="shaadi-h">Shubh Vivah</h2>
+      <p class="pheras__count" aria-live="polite">Phera <b data-phera>1</b> of 7</p>
+    </header>
+    <div class="pheras__stage" aria-hidden="true">
+      <svg viewBox="0 0 320 320">
+        <circle cx="160" cy="160" r="150" fill="url(#g-glow)" opacity=".5"/>
+        <g class="pheras__diyas"></g>
+        <circle class="pheras__track" cx="160" cy="160" r="104" fill="none"/>
+        <circle class="pheras__trail" cx="160" cy="160" r="104" fill="none" transform="rotate(-90 160 160)"/>
+        <!-- havan kund from above -->
+        <rect x="112" y="112" width="96" height="96" rx="4" fill="#5A1A10"/>
+        <rect x="118" y="118" width="84" height="84" rx="3" fill="#7A2A1A"/>
+        <rect x="126" y="126" width="68" height="68" rx="3" fill="#93391F"/>
+        <rect x="134" y="134" width="52" height="52" rx="2" fill="#3A0E08"/>
+        <rect x="112" y="112" width="96" height="96" rx="4" fill="none" stroke="#E6B25A" stroke-width="1.2" opacity=".7"/>
+        <g class="fire" transform="translate(160 160)">
+          <path class="fire__a" d="M0 -30 C8 -14 26 -16 20 0 C28 12 10 22 0 30 C-10 22 -28 12 -20 0 C-26 -16 -8 -14 0 -30 Z" fill="#E8551C"/>
+          <path class="fire__b" d="M0 -22 C6 -10 18 -10 14 0 C20 8 7 16 0 22 C-7 16 -20 8 -14 0 C-18 -10 -6 -10 0 -22 Z" fill="#F7A21B"/>
+          <path class="fire__c" d="M0 -12 C4 -5 9 -4 7 0 C9 5 4 8 0 12 C-4 8 -9 5 -7 0 C-9 -4 -4 -5 0 -12 Z" fill="#FFF1B8"/>
+        </g>
+        <!-- the couple, tied together (gathbandhan) -->
+        <g class="pheras__couple">
+          <g transform="translate(160 56)">
+            <path d="M-11 0 C-4 8 4 8 11 0" fill="none" stroke="#FFE7A8" stroke-width="2" stroke-dasharray="2 2"/>
+            <circle cx="-11" cy="0" r="9" fill="#E6B25A"/>
+            <circle cx="-11" cy="0" r="4.5" fill="#FFF3DD"/>
+            <circle cx="11" cy="0" r="9" fill="#E23A2E"/>
+            <circle cx="11" cy="0" r="4.5" fill="#FFF3DD"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <ol class="pheras__vows">
+      <li>For nourishment, and a home that always has enough to share.</li>
+      <li>For strength, in body and in spirit.</li>
+      <li>For prosperity, earned honestly and given freely.</li>
+      <li>For family, and equal love for both of ours.</li>
+      <li>For the generations that will follow us.</li>
+      <li>For health, and every season together.</li>
+      <li>For friendship. On the seventh step, we become companions for life.</li>
+    </ol>
+  </div>
+  <div class="event__body shaadi__body">
+    <p class="event__copy rise">Seven steps around the sacred fire, and two families become one. Please be seated by eight; the muhurat waits for no one.</p>
+    <dl class="facts rise">
+      <div><dt>Baraat</dt><dd>Saturday 13 February · 6:00 PM</dd></div>
+      <div><dt>Pheras</dt><dd>Saturday 13 February · 8:15 PM</dd></div>
+      <div><dt>Where</dt><dd>The Lakeside Mandap, Rangmahal Lake Palace</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 7 · RECEPTION ------------------------------------------------------------>
+<section class="event event--reception g-midnight" id="reception" aria-labelledby="reception-h">
+  <svg class="reception__sky" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path class="lights__wire" d="M-10 40 Q100 130 200 70 Q300 10 410 90" fill="none" stroke="#3A4280" stroke-width="1.5"/>
+    <g class="lights"></g>
+    <g class="reception__stars"></g>
+    <g transform="translate(318 168)">
+      <path d="M8 -29 A30 30 0 1 0 22 21 A26 26 0 1 1 8 -29 Z" fill="#F4E9C8"/>
+    </g>
+  </svg>
+  <div class="event__body reception__body">
+    <h2 class="event__title reception__h" id="reception-h"><span class="kin">The rituals are done.</span> <span class="kin kin--em">The night is ours.</span></h2>
+    <p class="event__copy rise">Dinner, a few speeches we'll try to keep short, and a dance floor that closes when the last aunty leaves.</p>
+    <dl class="facts rise">
+      <div><dt>When</dt><dd>Sunday 14 February · 7:30 PM</dd></div>
+      <div><dt>Where</dt><dd>Sheesh Bagh Gardens, Udaipur</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 8 · WHAT TO WEAR ------------------------------------------------------------>
+<section class="dress g-paper" id="dress" aria-labelledby="dress-h">
+  <div class="wrap">
+    <h2 class="sec-h rise" id="dress-h">What to wear</h2>
+    <p class="sec-lede rise">Four celebrations, four palettes. Swipe through.</p>
+  </div>
+  <ul class="rail" id="dressRail" aria-label="Dress palettes">
+    <li class="look" style="--a:#F6C445;--b:#E8731A;--c:#FFF6E0">
+      <div class="look__sw" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h3 class="look__h">Haldi</h3>
+      <p class="look__pal">Turmeric yellow, marigold, white</p>
+      <p class="look__note">Light cottons and kurtas you're happy to retire afterwards.</p>
+    </li>
+    <li class="look" style="--a:#0C4A51;--b:#7A8A35;--c:#E86A9A">
+      <div class="look__sw" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h3 class="look__h">Mehendi &amp; Sangeet</h3>
+      <p class="look__pal">Peacock teal, henna green, rani pink</p>
+      <p class="look__note">Festive, twirl-friendly, and shoes you can actually dance in.</p>
+    </li>
+    <li class="look" style="--a:#0F6B4A;--b:#8C1C2E;--c:#E6B25A">
+      <div class="look__sw" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h3 class="look__h">Shubh Vivah</h3>
+      <p class="look__pal">Emerald, ruby, antique gold</p>
+      <p class="look__note">Traditional Indian wear. We'll leave the bridal red to Meera.</p>
+    </li>
+    <li class="look" style="--a:#1B2150;--b:#0B0E22;--c:#C9CCE0">
+      <div class="look__sw" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h3 class="look__h">Reception</h3>
+      <p class="look__pal">Midnight blue, black, silver</p>
+      <p class="look__note">Evening wear or Indo-western, with a little shimmer.</p>
+    </li>
+  </ul>
+  <div class="rail-dots" role="group" aria-label="Choose a palette">
+    <button type="button" aria-label="Haldi palette" aria-current="true"></button>
+    <button type="button" aria-label="Mehendi and Sangeet palette"></button>
+    <button type="button" aria-label="Shubh Vivah palette"></button>
+    <button type="button" aria-label="Reception palette"></button>
+  </div>
+</section>
+
+<!-- 9 · VENUE ------------------------------------------------------------------>
+<section class="venue g-paper2" id="venue" aria-labelledby="venue-h">
+  <div class="wrap">
+    <h2 class="sec-h rise" id="venue-h">Where we'll celebrate</h2>
+    <div class="tabs rise" role="tablist" aria-label="Venues">
+      <button class="tab" role="tab" id="tab-w" aria-controls="panel-w" aria-selected="true" type="button">The wedding <span>12 &amp; 13 Feb</span></button>
+      <button class="tab" role="tab" id="tab-r" aria-controls="panel-r" aria-selected="false" tabindex="-1" type="button">The reception <span>14 Feb</span></button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-w" aria-labelledby="tab-w">
+      <figure class="postcard">
+        <svg viewBox="0 0 340 220" aria-hidden="true">
+          <defs>
+            <linearGradient id="g-dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7C6A3"/><stop offset=".6" stop-color="#FBE3C2"/><stop offset="1" stop-color="#FFF1DA"/></linearGradient>
+            <linearGradient id="g-lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FB7B8"/><stop offset="1" stop-color="#3F7F86"/></linearGradient>
+          </defs>
+          <rect width="340" height="220" fill="url(#g-dawn)"/>
+          <circle cx="262" cy="70" r="22" fill="#F9A65B" opacity=".8"/>
+          <path d="M0 120 C60 110 90 116 140 112 C200 108 260 116 340 110 V140 H0 Z" fill="#C9A98A" opacity=".6"/>
+          <g fill="#F6EEDF" stroke="#B99269" stroke-width="1">
+            <rect x="70" y="92" width="200" height="50"/>
+            <rect x="110" y="70" width="120" height="24"/>
+            <path d="M120 70 C120 52 140 46 140 46 C140 46 160 52 160 70 Z"/>
+            <path d="M180 70 C180 52 200 46 200 46 C200 46 220 52 220 70 Z"/>
+            <path d="M156 70 C156 40 170 30 170 30 C170 30 184 40 184 70 Z"/>
+            <rect x="62" y="84" width="22" height="58"/><path d="M60 84 C60 70 73 64 73 64 C73 64 86 70 86 84 Z"/>
+            <rect x="256" y="84" width="22" height="58"/><path d="M254 84 C254 70 267 64 267 64 C267 64 280 70 280 84 Z"/>
+          </g>
+          <g fill="#C9A06A">
+            <path d="M88 142 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M114 142 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M140 142 v-22 a7 7 0 0 1 14 0 v22z"/>
+            <path d="M186 142 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M212 142 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M238 142 v-22 a7 7 0 0 1 14 0 v22z"/>
+            <path d="M163 142 v-28 a7 7 0 0 1 14 0 v28z"/>
+          </g>
+          <rect y="142" width="340" height="78" fill="url(#g-lake)"/>
+          <g opacity=".25" fill="#F6EEDF" transform="translate(0 284) scale(1 -1)"><rect x="70" y="92" width="200" height="50"/><rect x="110" y="70" width="120" height="24"/></g>
+          <path d="M20 170 H90 M150 186 H260 M60 202 H130 M230 166 H320" stroke="#CFE6E2" stroke-width="1.4" opacity=".6"/>
+          <path d="M250 196 C262 204 292 204 302 196 Z" fill="#5A2A14"/><path d="M276 196 V178 L290 194 Z" fill="#F6EEDF"/>
+        </svg>
+        <figcaption>An illustration of the venue, not a photograph.</figcaption>
+      </figure>
+      <h3 class="panel__h">Rangmahal Lake Palace</h3>
+      <p class="panel__addr">Lake Pichola, Udaipur, Rajasthan</p>
+      <ul class="panel__list">
+        <li>Haldi · <span class="nw">Fri 12 Feb, 10:30 AM</span></li>
+        <li>Mehendi &amp; Sangeet · <span class="nw">Fri 12 Feb, from 3:00 PM</span></li>
+        <li>Shubh Vivah · <span class="nw">Sat 13 Feb, from 6:00 PM</span></li>
+      </ul>
+      <a class="btn btn--ghost" data-map="wedding" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg>
+        Open in Maps
+      </a>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-r" aria-labelledby="tab-r" hidden>
+      <figure class="postcard">
+        <svg viewBox="0 0 340 220" aria-hidden="true">
+          <rect width="340" height="220" fill="#141A40"/>
+          <g fill="#F4E9C8"><circle cx="40" cy="30" r="1.2"/><circle cx="120" cy="18" r="1"/><circle cx="210" cy="36" r="1.3"/><circle cx="300" cy="22" r="1"/><circle cx="260" cy="60" r=".9"/><circle cx="80" cy="64" r=".9"/></g>
+          <path d="M0 160 C80 150 160 156 340 148 V220 H0 Z" fill="#1F3B2E"/>
+          <path d="M0 176 C100 168 220 174 340 166 V220 H0 Z" fill="#284B39"/>
+          <g fill="#13261C"><path d="M30 160 C10 120 40 80 52 70 C64 80 92 120 72 160 Z"/><rect x="49" y="150" width="6" height="16"/><path d="M276 154 C258 118 286 82 298 72 C310 82 336 118 318 154 Z"/><rect x="295" y="146" width="6" height="16"/></g>
+          <path d="M40 70 Q170 140 300 72" fill="none" stroke="#3A4280" stroke-width="1"/>
+          <g fill="#FFD36B"><circle cx="70" cy="86" r="3"/><circle cx="100" cy="99" r="3"/><circle cx="130" cy="108" r="3"/><circle cx="160" cy="111" r="3"/><circle cx="190" cy="110" r="3"/><circle cx="220" cy="104" r="3"/><circle cx="250" cy="94" r="3"/><circle cx="278" cy="82" r="3"/></g>
+          <g fill="#F4E9C8" stroke="#C9CCE0" stroke-width=".8"><rect x="120" y="128" width="100" height="40" rx="2"/><path d="M114 128 H226 L210 112 H130 Z"/></g>
+          <g fill="#FFD36B" opacity=".85"><rect x="132" y="138" width="10" height="16"/><rect x="152" y="138" width="10" height="16"/><rect x="178" y="138" width="10" height="16"/><rect x="198" y="138" width="10" height="16"/></g>
+        </svg>
+        <figcaption>An illustration of the venue, not a photograph.</figcaption>
+      </figure>
+      <h3 class="panel__h">Sheesh Bagh Gardens</h3>
+      <p class="panel__addr">Fateh Sagar Road, Udaipur, Rajasthan</p>
+      <ul class="panel__list">
+        <li>Reception · Sun 14 Feb, 7:30 PM</li>
+      </ul>
+      <a class="btn btn--ghost" data-map="reception" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg>
+        Open in Maps
+      </a>
+    </div>
+
+    <div class="travel rise">
+      <p><strong>Getting there.</strong> Fly into Udaipur (UDR). Tell us your arrival time in your reply and we'll arrange your pickup.</p>
+      <button class="btn btn--primary" type="button" id="icsBtn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        Save all the dates
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · RSVP + CLOSE ---------------------------------------------------------------->
+<section class="rsvp g-dusk" id="rsvp" aria-labelledby="rsvp-h">
+  <div class="wrap">
+    <form class="reply" id="replyForm" novalidate>
+      <h2 class="reply__h" id="rsvp-h">Kindly reply</h2>
+      <p class="reply__by">by Friday 15 January 2027</p>
+
+      <div class="field">
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="As you'd like it on your place card">
+        <p class="field__err" id="err-name" hidden>Please tell us your name.</p>
+      </div>
+
+      <div class="field">
+        <label for="f-phone">Phone (WhatsApp)</label>
+        <div class="phone">
+          <select id="f-cc" name="cc" aria-label="Country code">
+            <option value="+91" selected>IN +91</option>
+            <option value="+1">US +1</option>
+            <option value="+44">UK +44</option>
+            <option value="+971">AE +971</option>
+            <option value="+65">SG +65</option>
+            <option value="+61">AU +61</option>
+            <option value="+49">DE +49</option>
+            <option value="+64">NZ +64</option>
+          </select>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="98765 43210">
+        </div>
+      </div>
+
+      <fieldset class="field">
+        <legend>Will you join us?</legend>
+        <div class="choice">
+          <label class="choice__opt"><input type="radio" name="attend" value="yes" required><span class="choice__dot" aria-hidden="true"></span><span>Joyfully accept</span></label>
+          <label class="choice__opt"><input type="radio" name="attend" value="no"><span class="choice__dot" aria-hidden="true"></span><span>Regretfully decline</span></label>
+        </div>
+        <p class="field__err" id="err-attend" hidden>Please choose one.</p>
+      </fieldset>
+
+      <div class="if-yes" id="ifYes" hidden>
+        <div class="field">
+          <span class="label" id="guests-l">Guests, including you</span>
+          <div class="stepper" role="group" aria-labelledby="guests-l">
+            <button type="button" class="stepper__btn" data-step="-1" aria-label="One fewer guest">−</button>
+            <output class="stepper__val" id="guests" aria-live="polite">1</output>
+            <button type="button" class="stepper__btn" data-step="1" aria-label="One more guest">+</button>
+          </div>
+        </div>
+        <fieldset class="field">
+          <legend>Which celebrations?</legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="events" value="Haldi" checked><span>Haldi</span></label>
+            <label class="chip"><input type="checkbox" name="events" value="Mehendi & Sangeet" checked><span>Mehendi &amp; Sangeet</span></label>
+            <label class="chip"><input type="checkbox" name="events" value="Shubh Vivah" checked><span>Shubh Vivah</span></label>
+            <label class="chip"><input type="checkbox" name="events" value="Reception" checked><span>Reception</span></label>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="field">
+        <label for="f-note">A note for Aarav &amp; Meera <span class="opt">(optional)</span></label>
+        <textarea id="f-note" name="note" rows="3" placeholder="Blessings, arrival time, a song request…"></textarea>
+      </div>
+      <div class="hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+
+      <button class="btn btn--primary btn--wide" type="submit">Seal my reply</button>
+    </form>
+
+    <!-- The same envelope, waiting for your reply -->
+    <div class="sealed" id="sealed" hidden>
+      <div class="env env--reply" id="replyEnv">
+        <div class="env__back"></div>
+        <div class="env__card"><div class="env__card-inner"><p class="env__line" id="replyCardName">With love</p></div></div>
+        <svg class="env__pocket" viewBox="0 0 300 204" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 0 L150 112 L0 204 Z" fill="#7A1526"/><path d="M300 0 L150 112 L300 204 Z" fill="#7A1526"/>
+          <path d="M0 204 L150 98 L300 204 Z" fill="#8C1C2E"/>
+          <path d="M0 204 L150 98 L300 204" fill="none" stroke="#E6B25A" stroke-width="1.4" opacity=".7"/>
+        </svg>
+        <div class="env__flap"><svg viewBox="0 0 300 124" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H300 L150 122 Z" fill="#9A2235"/><path d="M0 0 L150 122 L300 0" fill="none" stroke="#E6B25A" stroke-width="1.4" opacity=".75"/></svg></div>
+        <div class="env__seal env__seal--stamp" aria-hidden="true">
+          <svg viewBox="-60 -60 120 120">
+            <use href="#seal-blob" x="-60" y="-60" width="120" height="120"/>
+            <circle r="38" fill="none" stroke="#5A0A16" stroke-width="3" opacity=".7"/>
+            <text class="seal__mono" y="12" text-anchor="middle" id="replyInitial">A</text>
+          </svg>
+        </div>
+      </div>
+      <h3 class="sealed__h" id="sealedH" tabindex="-1">Sealed with love.</h3>
+      <p class="sealed__p" id="sealedP">One last step: send it to the family.</p>
+      <div class="sealed__actions">
+        <a class="btn btn--primary" id="waBtn" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9.5c.3 2 2 3.8 4 4.4l1.2-1.2 1.8.8c-.2 1-1 1.7-2 1.6-3-.3-5.8-3-6.1-6 0-1 .6-1.8 1.6-2l.8 1.8z" fill="currentColor"/></svg>
+          Send on WhatsApp
+        </a>
+        <button class="btn btn--ghost" type="button" id="editReply">Change my reply</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="close">
+    <div class="close__diyas" aria-hidden="true">
+      <svg viewBox="-20 -34 40 44"><use href="#diya" x="-20" y="-34" width="40" height="44"/></svg>
+      <svg viewBox="-20 -34 40 44"><use href="#diya" x="-20" y="-34" width="40" height="44"/></svg>
+      <svg viewBox="-20 -34 40 44"><use href="#diya" x="-20" y="-34" width="40" height="44"/></svg>
+    </div>
+    <p class="close__with">With love and blessings,</p>
+    <p class="close__fam">The Mehta &amp; Iyer families</p>
+    <p class="close__tag">#AaravWedsMeera</p>
+  </footer>
+</section>
+</main>
+
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <symbol id="seal-blob" viewBox="-60 -60 120 120">
+      <path d="M0 -54 C14 -56 22 -48 33 -45 C46 -41 50 -30 53 -18 C57 -5 50 6 53 18 C56 32 44 40 34 47 C22 55 12 52 0 55 C-13 57 -22 50 -34 46 C-47 41 -52 30 -54 17 C-57 4 -50 -6 -53 -19 C-55 -33 -45 -41 -33 -46 C-22 -51 -13 -52 0 -54 Z" fill="url(#g-wax)"/>
+    </symbol>
+    <symbol id="lantern" viewBox="0 0 80 200">
+      <circle cx="40" cy="128" r="40" fill="url(#g-glow)"/>
+      <path d="M40 0 V72" stroke="#C8922F" stroke-width="1.2"/>
+      <path d="M28 72 H52 L58 84 H22 Z" fill="url(#g-brass)"/>
+      <path d="M22 84 C14 104 14 150 22 168 H58 C66 150 66 104 58 84 Z" fill="#C4283A"/>
+      <path d="M22 84 C14 104 14 150 22 168 H58 C66 150 66 104 58 84 Z" fill="#FFC23D" opacity=".35"/>
+      <path d="M31 86 C27 110 27 146 31 166 M40 86 V166 M49 86 C53 110 53 146 49 166" stroke="#8A5A14" stroke-width="1.2" fill="none"/>
+      <path d="M22 168 H58 L52 178 H28 Z" fill="url(#g-brass)"/>
+      <path d="M40 178 V196" stroke="#E6B25A" stroke-width="2.4"/>
+      <circle cx="40" cy="198" r="2.5" fill="#E6B25A"/>
+    </symbol>
+    <symbol id="corner" viewBox="0 0 80 80">
+      <path d="M4 76 V20 C4 10 10 4 20 4 H76" fill="none" stroke="currentColor" stroke-width="1.4"/>
+      <path d="M12 76 V26 C12 18 18 12 26 12 H76" fill="none" stroke="currentColor" stroke-width=".7"/>
+      <path d="M22 22 C34 18 40 28 32 34 C26 38 20 32 24 28 C27 25 31 28 29 30" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <circle cx="20" cy="20" r="2.4" fill="currentColor"/>
+      <path d="M44 4 C48 10 54 10 58 4 M4 44 C10 48 10 54 4 58" fill="none" stroke="currentColor" stroke-width="1"/>
+    </symbol>
+  </defs>
+</svg>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/ScrollToPlugin.min.js"></script>
+<script src="vendor/DrawSVGPlugin.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
